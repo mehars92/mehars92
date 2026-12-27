@@ -1,4 +1,4 @@
-# Hi, I'm Mehar Ali Shah
+# Hi, Syed I'm Mehar Ali Shah
 
 **Software Engineering student · COMSATS University Islamabad, Abbottabad Campus**
 
